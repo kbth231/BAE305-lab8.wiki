@@ -203,6 +203,8 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 
 7. Build the app and use the QR code to install it on the phone to test. Connect the battery pack and test your remote control. 
 
+Unfortunately, we were only able to complete parts 1 and 2 of lab 8.
+
 
 # Results
 # Discussion
