@@ -236,8 +236,6 @@ For Part 3, we were only able to modify the blocks section of our App Inventor 2
 
 **_Figure 7: Our partially completed bluetooth app interface from Part 3_**
 
-![](https://media-hosting.imagekit.io/3f308bba3c1947f6/Screenshot%202025-04-02%20at%208.31.15%E2%80%AFPM.png?Expires=1838248590&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=pQ25eyen28w-xOArNhAIX14YFmBjW9Np38587xwx9E0hEVWs-LmuGMXHZPEJ1A5Labck~cehJKtoumcFZQw8KxThUlxmKEzfxcA0Ee5rFnS1n~w~ZQMm2UnnxZxiqI1BElU7IFBafQPVK6oMeRqY57j9yuQfFrWy0TImyiZ3wdkS0e6mazMb5jPMBKysZL9mpMOhmO9iIcZOMK9UibN6ABUR78I7~l-NjYez-UjY-zFPNWBE7OiOTQkcoFwnitMU8SFJDEzV2713w6mAV5W109jlmxRt0Ub7hVgzaY6Gg1u6n9UjLYA5pRbKKsgjtTFSOuK860Yi8nd7pX3NEY5nwA__) 
-
 **_Figure 8: Our partially completed bluetooth app block design from Part 3_**
 
 # Discussion
