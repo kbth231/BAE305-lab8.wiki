@@ -35,12 +35,6 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 `const int BIN1 = 8;           //control pin 1 on the motor driver for the left motor`
 
 `int switchPin = 7;             //switch to turn the robot on and off`
-
-`//int speed = 30;`
-
-`//int motorPin = 9;`
-
-`//const int driveTime = 20;      //this is the number of milliseconds that it takes the robot to drive 1 inch`
   
 `//it is set so that if you tell the robot to drive forward 25 units, the robot drives about 25 inches`
 
@@ -78,7 +72,6 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 `/********************************************************************************/`
 `void loop()`
 `{`
-  `//analogWrite(motorPin, speed);`
   `if (digitalRead(7) == LOW)`
   `{                                                     //if the switch is in the ON position`
     `if (Serial.available() > 0)                         //if the user has sent a command to the RedBoard`
@@ -128,9 +121,6 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
         `delay (10000);`
         `rightMotor(0);                                  //turn the right motor off`
         `leftMotor(0);                                //drive the left wheel forward`
-                  `//drive the motors long enough turn the entered distance`
-        `//rightMotor(0);                                  //turn the right motor off`
-        `//leftMotor(0);                                   //turn the left motor off`
       `}`
     `}`
   `}`
@@ -185,7 +175,7 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 
 3. Ensure that the battery pack located on the bottom of the robot is not touching the floor when the binder clip is attached.
 
-### Part 3-Develop the App
+### Part 2-Develop the App
 1.Create an account and log in to App Inventor 2.
 2. We created a new project and named it BAE 305-Lab 8.
 3. In the Designer environment, insert one button to initialize serial communications, one label to display communication string received from the arduino. In addition, add as many user interface objects as needed to move the car forward, backward, left, and right and at a three different speeds. The layout screen is displayed in **_Figure 2_**.
