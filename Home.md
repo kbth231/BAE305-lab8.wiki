@@ -1,10 +1,11 @@
 # Laboratory Report for BAE 305 Lab 8
 # Lab 8-There's an App for That: App Development
 By: Kynady Thomas and Natalie Cupples
-# Introduction DONE
+
+# Introduction
 The goal of this lab was to learn a simple method of creating an "app" for mobile devices. App Inventor 2 was used to create the app. The app was created to remotely control for the SparkFun Robot car that we have been working on since Lab 5. In addition, the goal was to use Bluetooth modules in its simplest application to replace the USB wiring as the communications medium. 
 
-# Materials DONE
+# Materials
 * A computer capable of running Arduino IDE and chrome
 * A smartphone running an Android OS with the MIT AI2 Companion app 
 * RedBoard
@@ -20,7 +21,9 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 ### Part 1-Assemble and test your robot
 1. The robot was assembled by attaching the wheels to the motors used in lab 6. Figure 1 shows the assembled robot.
 
-![IMG_1736](https://github.com/user-attachments/assets/81f5a192-dfac-46d6-8acc-961ed35e64a1) **_Figure 1: The assembled robot_**
+![IMG_1736](https://github.com/user-attachments/assets/81f5a192-dfac-46d6-8acc-961ed35e64a1) 
+
+**_Figure 1: The assembled robot_**
 
 2. We verified that the robot moves forward, backward, right, and left according to the commands sent by serial communications using the code from Lab 6 Part 2. The code is below:
 
@@ -182,12 +185,14 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 4. From the Connectivity section, add a serial component. From the Sensors section, add a clock component.
 
 ![](https://media-hosting.imagekit.io/1296f2a2c2974c4d/Screenshot%202025-04-02%20at%207.44.13%E2%80%AFPM.png?Expires=1838245573&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=e3Z2xgkVx3SO-nqVVJfedvC~wqVgTKRwBhafFvP9SVls5vo5a0j6xayu7q0rHiviY9AG0f~OhbcKy7m7HgHf9yCypi6M7BCwj4PHgfP0iiXI3AcHofK22T9ts~LpH7247mOKCrtAxURKNj6Ym8ah14RKQ7PjN31PLOHBYQau2tbUcgZONG1PI0XvHAl1onQTkWTt8sVH8~rz67KpSmqyu56mtSpJGDTL1p8hzvDQTyJM8l4yviG2iNDricvk-zIRM0jAfbOFox6fXxTzY1mzulK3EZ23-897XvLNBzKmeQLTBFWVdOiw817zWsg~Md7Wbx8O0Antny61DV19ZEJ1Rg__)
+
 **_Figure 2: The User Interface_**
 
 5. Using the Blocks environment, add the blocks shown in the lab manual to establish the communications after clicking the serial communications button. 
 6. Using the block "call _serialObject_.WriteSerial.data" and a "text" block to send the commands to the Redboard. What was built using the Blocks environment is shown in **_Figure 6_** in Results.
 
 ![]( https://media-hosting.imagekit.io/059ad8330e31406d/Picture1.png?Expires=1838246080&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=UKZmqAGYX7Qu4cEt~lDxvSKHh2xGcKhJ0n~tCuoKZkUWISDp126BYCLg8OQEjzgg35rCwLnPwT0ZKlGRGaEXuEQ2ekn5KPp8vwQLnDVVVDirtAi9~asfkjHZy8xKm5Ybw8ONtMC~vGOdtP7~oNP78Lf9l9SAN2C2N9mjGqOhT9QrigkvmEl80GivuryVex7rGqf9Yclu8hEfqHBbmVGQjaPA4gRwAUiVV3GFStPdOQIiXU0JOlyJ-r3QAe4orgsluyrwJPZjeLPMWssbP8U138B8wIFYtEZKy505fMLGzT8X8Vlru9ZYNudyyl90j~VUtDAJJKSkoi9VqsMet6tYnw__)
+
 **_Figure 3: An example section of Blocks from the lab document_**
 
 7. Build the app and use the QR code to install it on the phone to test. Connect the battery pack and test your remote control. 
@@ -196,6 +201,7 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 1. Use the image below to create a similar model on your breadboard. Make sure to use pins 2 and 3 for Rx and Tx. Also, don't forget to add a 1 kOhm-2kOhm voltage divider.
 
 ![](https://media-hosting.imagekit.io/26cedd366c924968/Picture2.png?Expires=1838249552&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=FkXF85YM~rNCP16wc83dBQFdSvNob1-JfW3qqOEvKyLDT0dP-YZ3~PHsJUxz20oQcuCRyh~r7Qzg5eS2DGJn0fEgjrRywVNKIyt5k-XeAI2ah3OM806bmdG93jeaEAnuNoqun16N41aavj4-t1-KyonrFrB6svvCmSKrH3-5XSYCEUUa2DW8-b8f7DmeAbhEZivlM-4gdAB0SAUP0OyogbicNYDq-Exx-V8KHvkaZA6tDcGTe0v~P79RhNJxZF0LX4sEj7cGi2xPEZu-CxsdFd4ZP9MKJxB5jyhzGlG6nJBZBfO9wdkewkNxYSFSeZYjKqyoGFQvSqy3FSAJ17QRyg__)
+
 **_Figure 4: Wiring diagram for Bluetooth app_**
 
 2. Open the same App Inventor 2 website as before and save the previous design.
@@ -215,19 +221,23 @@ After following the instructions from the lab document, we were able to successf
 Part 2 of this lab asked us to develop an app and connect it to a mobile device in order to control the robot car. While we were able to build the app, there was a problem getting the phone to communicate with the car. Nonetheless, we inserted pictures of our app and block design below. **_Figure 5_** shows the interface that was displayed on the phone screen after downloading the app. **_Figure 6_** shows the block design that we created to run this app.
 
 ![Screenshot 2025-04-01 212708](https://github.com/user-attachments/assets/1ef1208c-61c6-468c-b8b0-247e6d30f1b8) 
+
 **_Figure 5: Our app interface_**
 
 ![Screenshot 2025-03-26 165055](https://github.com/user-attachments/assets/b5f55910-fec9-4db4-a7f3-7c5c59aee156)
 ![Screenshot 2025-03-26 165104](https://github.com/user-attachments/assets/8a1a04d3-395a-48d9-b34e-91c094befde5) 
+
 **_Figure 6: Our blocks section for Part 2_**
 
 ### Part 3- Wireless Remote
 For Part 3, we were only able to modify the blocks section of our App Inventor 2 workspace. Shown in **_Figure 7_** are the new interface components that had to be added to use Bluetooth on the robot car. **_Figure 8_** shows the blocks design for these new components.
 
 ![](https://media-hosting.imagekit.io/39fe5a223910441f/Screenshot%202025-04-02%20at%209.25.35%E2%80%AFPM.png?Expires=1838251544&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=f5mcXJS8h8n8768mHg9K1efwl0Bu5PI2GGDdc3RZbiFIEhAOf1JklcYpD3G-wmD37PytKqOpJD0KGUZLioh5oA79huenElwEp6SECW1Srcn1bJS7NilNGlHi1XjqppQ0Ajo84stVv~g2bwnuaU6QTwrAbdhJn3n8uyx9MbH0Gvi9jXN5UThgYRwRHl7U9SD1NOnpjq471Knwb64FBz9bqU0d4gJD~QqgxlRZilGGSQyGWdIbi~8rzgQPkdsSj3nzflw-XKC-El6CBY1Y0zM5VmcrDWnGoBlKU2~huO-05-7L8w5rkmXIVZSh52o5hwqgMt0MPOeCgOPtpxtcEaZ2EA__)
+
 **_Figure 7: Our partially completed bluetooth app interface from Part 3_**
 
 ![](https://media-hosting.imagekit.io/3f308bba3c1947f6/Screenshot%202025-04-02%20at%208.31.15%E2%80%AFPM.png?Expires=1838248590&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=pQ25eyen28w-xOArNhAIX14YFmBjW9Np38587xwx9E0hEVWs-LmuGMXHZPEJ1A5Labck~cehJKtoumcFZQw8KxThUlxmKEzfxcA0Ee5rFnS1n~w~ZQMm2UnnxZxiqI1BElU7IFBafQPVK6oMeRqY57j9yuQfFrWy0TImyiZ3wdkS0e6mazMb5jPMBKysZL9mpMOhmO9iIcZOMK9UibN6ABUR78I7~l-NjYez-UjY-zFPNWBE7OiOTQkcoFwnitMU8SFJDEzV2713w6mAV5W109jlmxRt0Ub7hVgzaY6Gg1u6n9UjLYA5pRbKKsgjtTFSOuK860Yi8nd7pX3NEY5nwA__) 
+
 **_Figure 8: Our partially completed bluetooth app block design from Part 3_**
 
 # Discussion
