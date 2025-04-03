@@ -181,15 +181,13 @@ The goal of this lab was to learn a simple method of creating an "app" for mobil
 3. In the Designer environment, insert one button to initialize serial communications, one label to display communication string received from the arduino. In addition, add as many user interface objects as needed to move the car forward, backward, left, and right and at a three different speeds. The layout screen is displayed in **_Figure 2_**.
 4. From the Connectivity section, add a serial component. From the Sensors section, add a clock component.
 
-![Screenshot 2025-04-01 212708](https://github.com/user-attachments/assets/1ef1208c-61c6-468c-b8b0-247e6d30f1b8) **_Figure 2: the user interface_**
+![](https://media-hosting.imagekit.io/1296f2a2c2974c4d/Screenshot%202025-04-02%20at%207.44.13%E2%80%AFPM.png?Expires=1838245573&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=e3Z2xgkVx3SO-nqVVJfedvC~wqVgTKRwBhafFvP9SVls5vo5a0j6xayu7q0rHiviY9AG0f~OhbcKy7m7HgHf9yCypi6M7BCwj4PHgfP0iiXI3AcHofK22T9ts~LpH7247mOKCrtAxURKNj6Ym8ah14RKQ7PjN31PLOHBYQau2tbUcgZONG1PI0XvHAl1onQTkWTt8sVH8~rz67KpSmqyu56mtSpJGDTL1p8hzvDQTyJM8l4yviG2iNDricvk-zIRM0jAfbOFox6fXxTzY1mzulK3EZ23-897XvLNBzKmeQLTBFWVdOiw817zWsg~Md7Wbx8O0Antny61DV19ZEJ1Rg__)
+**_Figure 2: The User Interface_**
 
 5. Using the Blocks environment, add the blocks shown in the lab manual to establish the communications after clicking the serial communications button. 
-6. Using the block "call _serialObject_.WriteSerial.data" and a "text" block to send the commands to the Redboard. What was built using the Blocks environment is shown in **_Figures 3 and 4_**
+6. Using the block "call _serialObject_.WriteSerial.data" and a "text" block to send the commands to the Redboard. What was built using the Blocks environment is shown in **_Figures 3 and 4_** ###########
 
-![Screenshot 2025-03-26 165055](https://github.com/user-attachments/assets/b5f55910-fec9-4db4-a7f3-7c5c59aee156) **_Figure 3_**
-
-
-![Screenshot 2025-03-26 165104](https://github.com/user-attachments/assets/8a1a04d3-395a-48d9-b34e-91c094befde5) **_Figure 4_**
+![]( https://media-hosting.imagekit.io/059ad8330e31406d/Picture1.png?Expires=1838246080&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=UKZmqAGYX7Qu4cEt~lDxvSKHh2xGcKhJ0n~tCuoKZkUWISDp126BYCLg8OQEjzgg35rCwLnPwT0ZKlGRGaEXuEQ2ekn5KPp8vwQLnDVVVDirtAi9~asfkjHZy8xKm5Ybw8ONtMC~vGOdtP7~oNP78Lf9l9SAN2C2N9mjGqOhT9QrigkvmEl80GivuryVex7rGqf9Yclu8hEfqHBbmVGQjaPA4gRwAUiVV3GFStPdOQIiXU0JOlyJ-r3QAe4orgsluyrwJPZjeLPMWssbP8U138B8wIFYtEZKy505fMLGzT8X8Vlru9ZYNudyyl90j~VUtDAJJKSkoi9VqsMet6tYnw__)
 
 7. Build the app and use the QR code to install it on the phone to test. Connect the battery pack and test your remote control. 
 
@@ -197,6 +195,23 @@ Unfortunately, we were only able to complete parts 1 and 2 of lab 8.
 
 
 # Results
+
+![Screenshot 2025-04-01 212708](https://github.com/user-attachments/assets/1ef1208c-61c6-468c-b8b0-247e6d30f1b8) **_Figure 3: Our app interface_**
+
+![Screenshot 2025-03-26 165055](https://github.com/user-attachments/assets/b5f55910-fec9-4db4-a7f3-7c5c59aee156) **_Figure 4_**
+
+
+![Screenshot 2025-03-26 165104](https://github.com/user-attachments/assets/8a1a04d3-395a-48d9-b34e-91c094befde5) **_Figure 5_**
+
+![](https://media-hosting.imagekit.io/3f308bba3c1947f6/Screenshot%202025-04-02%20at%208.31.15%E2%80%AFPM.png?Expires=1838248590&Key-Pair-Id=K2ZIVPTIP2VGHC&Signature=pQ25eyen28w-xOArNhAIX14YFmBjW9Np38587xwx9E0hEVWs-LmuGMXHZPEJ1A5Labck~cehJKtoumcFZQw8KxThUlxmKEzfxcA0Ee5rFnS1n~w~ZQMm2UnnxZxiqI1BElU7IFBafQPVK6oMeRqY57j9yuQfFrWy0TImyiZ3wdkS0e6mazMb5jPMBKysZL9mpMOhmO9iIcZOMK9UibN6ABUR78I7~l-NjYez-UjY-zFPNWBE7OiOTQkcoFwnitMU8SFJDEzV2713w6mAV5W109jlmxRt0Ub7hVgzaY6Gg1u6n9UjLYA5pRbKKsgjtTFSOuK860Yi8nd7pX3NEY5nwA__) **_Figure 6: Our partially completed bluetooth app interface_**
+
+Results: Data or outcome from the work. Should include:
+Tables
+Drawings
+Pictures
+Modified Schematics
+Modified Code
+
 # Discussion
 **In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?**
 We found that the minimum speed that will move the motors is 65.
