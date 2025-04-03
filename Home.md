@@ -242,7 +242,7 @@ For Part 3, we were only able to modify the blocks section of our App Inventor 2
 
 # Discussion
 **In Lab 6 we found out what was the minimum speed that will move the motors. What is the minimum speed that will move the complete car?**
-We found that the minimum speed that will move the motors is 65.
+We found that the minimum speed that will move the motors is 65. At this speed, the car can move in all 4 directions but is just barely crawling. We set our "slow" speed in the app to 100 to ensure that the car will drive properly.
 
 # Conclusion
 Overall, this lab taught us how to create a simple app for mobile devices. In order to use this app, we modified pre-written code to connect to a robot car that we built using pieces from our SparkFun kit. After this was built we ran the code, took a few measurements, and set it aside to be connected to the App Inventor 2 website. In this interface, we designed an app that can move the car forwards, backwards, right, and left at any of the three pre-selected speeds. However, while we successfully built the car and app, there was a problem getting it to perform certain controls and we were not able to see the functioning product. We chose to continue with the lab and created another app for Bluetooth connections but due to time constraints, could not see the final result. 
